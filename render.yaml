@@ -1,0 +1,25 @@
+﻿# FAS Dev Group
+
+FAS Development Group official future-ready landing platform.
+
+## Run locally
+
+`ash
+npm install
+npm run dev
+
+
+
+@"
+services:
+  - type: web
+    name: fas-dev-group
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: GEMINI_API_KEY
+        sync: false

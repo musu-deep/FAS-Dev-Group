@@ -1,0 +1,8 @@
+{
+  "name": "FAS Development",
+  "description": "مجموعة فاس التنموية - بوابة الاستثمار والتطوير المستقبلي المتعدد القطاعات",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
